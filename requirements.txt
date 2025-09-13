@@ -1,0 +1,9 @@
+streamlit>=1.20
+pandas
+pyodbc
+numpy
+python-dotenv
+networkx
+torch
+torchvision
+matplotlib

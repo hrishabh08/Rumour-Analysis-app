@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Streamlit specific
+.streamlit/
+**/.streamlit/secrets.toml
+
+# Database files (if using SQLite locally)
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+*.toml
+
+# IDE/Editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Build / Distribution
+build/
+dist/
